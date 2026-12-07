@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrew Seabrook — Personal Lab (lab.seabrook.co)</title>
+<meta name="description" content="Independent, self-funded technical experiments, empirical AI evaluations, tools, and engineering notes by Andrew Seabrook.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andrew Seabrook — Personal Lab">
+<meta property="og:description" content="Independent, self-funded technical experiments, empirical AI evaluations, tools, and engineering notes.">
+<meta property="og:url" content="https://lab.seabrook.co/">
+<style>
+  :root {
+    --bg: #fafaf9;
+    --surface: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --accent: #1d4ed8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 72px 24px 80px; }
+  .kicker {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-size: 38px;
+    line-height: 1.12;
+    letter-spacing: -0.028em;
+    font-weight: 850;
+    margin: 0 0 14px;
+  }
+  .lead {
+    font-size: 17.5px;
+    color: var(--muted);
+    margin: 0 0 36px;
+    max-width: 660px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 26px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+  }
+  .card-tag {
+    font-size: 11.5px;
+    font-weight: 800;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 6px;
+  }
+  .card h2 {
+    font-size: 21px;
+    line-height: 1.28;
+    margin: 0 0 8px;
+    letter-spacing: -0.015em;
+  }
+  .card h2 a { color: var(--ink); text-decoration: none; }
+  .card h2 a:hover { color: var(--accent); }
+  .card p {
+    margin: 0 0 16px;
+    color: #334155;
+    font-size: 15.5px;
+  }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .btn-primary { background: #1d4ed8; color: #ffffff; }
+  .btn-primary:hover { background: #1e40af; }
+  .btn-ghost { background: #f1f5f9; color: #1e293b; border: 1px solid #cbd5e1; }
+  .btn-ghost:hover { background: #e2e8f0; }
+  .two-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 13.5px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .wrap { padding: 48px 18px 64px; }
+    h1 { font-size: 31px; }
+    .two-col { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="kicker">lab.seabrook.co</div>
+    <h1>Andrew Seabrook</h1>
+    <p class="lead">Personal lab for independent technical experiments, empirical AI evaluations, tools, and engineering notes. Built on personal time and hardware—views and work are strictly my own.</p>
+
+    <div class="grid">
+      <section class="card">
+        <div class="card-tag">Empirical Research &amp; Field Reports</div>
+        <h2><a href="/research/">AI Benchmarks &amp; Open Evaluation Studies</a></h2>
+        <p>Self-funded, reproducible evaluations of models and agent architectures, backed by archived API receipts, pinned corpora, and zero-dependency offline scorers.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/research/decision-models-audit/">Latest: Decision Models Audit &rarr;</a>
+          <a class="btn btn-ghost" href="/research/">All Field Reports</a>
+        </div>
+      </section>
+
+      <div class="two-col">
+        <section class="card">
+          <div class="card-tag">Writing</div>
+          <h2><a href="https://andrewseabrook.substack.com" target="_blank" rel="noopener">Substack &#8599;</a></h2>
+          <p>Long-form essays, practical summaries, and systems notes published at andrewseabrook.substack.com.</p>
+          <div class="actions">
+            <a class="btn btn-ghost" href="https://andrewseabrook.substack.com" target="_blank" rel="noopener">Read on Substack &#8599;</a>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-tag">Code &amp; Open Data</div>
+          <h2><a href="https://github.com/seablab" target="_blank" rel="noopener">GitHub (seablab) &#8599;</a></h2>
+          <p>Source repositories, archived benchmark datasets, offline verification scripts, and standalone personal projects.</p>
+          <div class="actions">
+            <a class="btn btn-ghost" href="https://github.com/seablab" target="_blank" rel="noopener">Browse GitHub &#8599;</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      <span>Andrew Seabrook &middot; Independent, self-funded personal work (views my own)</span>
+      <span><a href="/research/">Research</a> &middot; <a href="https://github.com/seablab" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://andrewseabrook.substack.com" target="_blank" rel="noopener">Substack</a></span>
+    </footer>
+  </main>
+</body>
+</html>
